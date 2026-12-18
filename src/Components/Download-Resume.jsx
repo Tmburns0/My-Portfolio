@@ -1,5 +1,5 @@
 import { FaDownload } from "react-icons/fa";
-import ResumePDF from "../assets/TandreaB-Resume.pdf";
+import ResumePDF from "../assets/TandreaBurns-Resume.pdf";
 
 const DownloadResume = () => {
   return (

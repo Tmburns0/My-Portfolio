@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import "../Styling/Homepage.css";
 import avatarOne from "../assets/Headshots.jpg";
 import fireworks from "../assets/Fireworks-three.jpg";
-import ResumePDF from "../assets/Tandrea-Burns-Resume.pdf"; 
+import ResumePDF from "../assets/TandreaBurns-Resume.pdf"; 
 
 const Homepage = () => {
   return (
