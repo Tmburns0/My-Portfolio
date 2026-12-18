@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  justify-content: center;
+}
+
+
+.projects-section {
+  padding: 2rem;
+  background-color: #fff;
+  color: #333;
+  width: 100%;
+  margin: 0 auto;
+
+}
+
+.projects-header-section {
+  width: 100%; 
+  text-align: center;
+}
+
+/* Header Title */
+.projects-header {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #000;
+  margin-top: 4rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Projects Container */
+.projects-container,
+.double-row {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 2rem;
+  justify-content: center;
+  width: 100%; 
+  margin: 0 auto;
+}
+
+.project-card {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+
+.project-details {
+  padding: 1rem;
+  
+}
+
+.project-details h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.project-details p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+
+.github-link {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 30px;
+  height: auto;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.github-link:hover {
+  opacity: 1;
+}
+
+.github-link img {
+  width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .projects-container {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .project-card {
+      width: 100%; /* Makes cards adapt to mobile screens */
+  }
+
+  .projects-header {
+      font-size: 2.5rem; /* Adjusted for smaller screens */
+  }
+}

@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.homepage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  width: 100%;
+  padding: 2rem;
+  gap: 1.5rem; 
+  flex-wrap: wrap; 
+}
+
+.left-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px; 
+}
+
+.avatar-image {
+  width: 500x;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0;
+  position: relative;
+  z-index: 999;
+}
+
+.middle-section {
+  flex: 2;
+  text-align: center;
+  padding: 2rem;
+}
+
+.right-section {
+  flex: 1.5; 
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  min-width: 350px; 
+}
+
+/* Headline */
+.right-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+/* Paragraph */
+.right-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  color: #444;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Button Styles */
+.resume,
+.contact {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.resume {
+  background-color: #333;
+  color: #fff;
+}
+
+.resume:hover {
+  background-color: #555;
+}
+
+.contact {
+  background-color: #fff;
+  color: #333;
+  border: 2px solid #333;
+}
+
+.contact:hover {
+  background-color: #f0f0f0;
+}
+
+.fireworks-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative; 
+  bottom: 20px;
+  right: 0;
+  z-index: 1000;
+}
+
+
+.fireworks-image {
+  width: 560px !important; 
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+ 
+}
+
+.hire-me-fixed {
+  position: fixed;
+  bottom: 30px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.hire-me-button {
+  background-color: #333;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hire-me-button:hover {
+  background-color: #555;
+}
+
+
+@media screen and (max-width: 768px) {
+  .homepage {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left-section, .middle-section, .right-section {
+    width: 100%;
+  }
+
+  .fireworks-container {
+    bottom: 10px;
+    right: 0;
+  }
+
+  .fireworks-image {
+    width: 400px; /* ✅ Adjusted for mobile */
+  }
+}
